@@ -20,5 +20,5 @@ Program ini memungkinkan pengguna untuk:
 1. Buka terminal/IDE (misalnya VS Code atau IntelliJ)
 2. Compile semua file:
    ```bash
-   javac ProgramPerpustakaanMini/*.java
+   javac ProgramPerpustakaanMini/*.java oke
  
