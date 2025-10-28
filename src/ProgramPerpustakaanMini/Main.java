@@ -5,7 +5,7 @@ import java.util.Scanner;
 /**
  * Kelas utama untuk menjalankan program perpustakaan mini.
  *
- * Program ini menampilkan daftar buku, meminta pengguna memilih buku,
+ * Program ini menampilkan daftar buku, meminta p engguna memilih buku,
  * lalu memproses peminjaman berdasarkan input pengguna.
  *
  * @author Gita
